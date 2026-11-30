@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Информация об авторе сайта и образовательной программе.">
+  <title>Digital Law — об авторе</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/about.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">DL</span><span>Digital Law</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Меню</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="articles.html">Статьи</a><a href="topics.html">Разделы</a><a href="about.html">Об авторе</a><a href="feedback.html">Обратная связь</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-intro" id="intro">
+      <p class="eyebrow">Информация</p><h1>Об авторе проекта</h1>
+      <p class="lead">Сведения об авторе, образовательной программе и её представителях.</p>
+    </section>
+
+    <nav class="in-page-nav" aria-label="Навигация по странице">
+      <a href="#student-profile">Об авторе</a><a href="#program-info">Образовательная программа</a><a href="#program-team">Руководитель и менеджер</a><a href="#top">К началу страницы ↑</a>
+    </nav>
+
+    <section class="profile-layout" id="student-profile">
+      <div class="profile-avatar" id="student-avatar" aria-label="Место для фотографии автора">АД</div>
+      <div class="profile-details">
+        <p class="eyebrow">Автор сайта</p>
+        <h2 id="student-name">Курбанова Арина Данииловна</h2>
+        <p class="profile-line" id="student-group">Группа БЮРЦЮ252</p>
+        <p class="profile-line" id="student-university">НИУ ВШЭ</p>
+        <a class="text-link" id="student-email" href="mailto:adkurbanova@edu.hse.ru">adkurbanova@edu.hse.ru</a>
+        <div class="work-links">
+          <a class="button button-outline button-small" id="work-one" href="https://github.com/quistall1/web-study-arina-1013" target="_blank" rel="noopener">Контрольная работа № 1</a>
+          <a class="button button-outline button-small" id="work-two" href="https://github.com/quistall1/digital-law" target="_blank" rel="noopener">Контрольная работа № 2</a>
+        </div>
+        <p class="small-note">После завершения проекта ссылка на контрольную № 2 будет заменена на адрес опубликованной работы.</p>
+      </div>
+    </section>
+
+    <section class="section" id="program-info">
+      <div class="section-heading"><p class="eyebrow">Образование</p><h2 id="program-name">Юриспруденция: цифровой юрист</h2></div>
+      <p id="program-description" class="section-text">Бакалаврская программа НИУ ВШЭ сочетает классическую юридическую подготовку с изучением современных технологий, цифровых инструментов и междисциплинарных подходов.</p>
+      <a class="text-link" id="program-link" href="https://www.hse.ru/ba/dlawyer/" target="_blank" rel="noopener">Официальная страница образовательной программы <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="section" id="program-team">
+      <div class="section-heading"><p class="eyebrow">Представители программы</p><h2>Руководитель и менеджер</h2></div>
+      <div class="people-grid">
+        <article class="person-card">
+          <div class="person-avatar" id="leader-avatar" aria-label="Место для фотографии академического руководителя">МЖ</div>
+          <div>
+            <p class="person-role">Академический руководитель</p>
+            <h3 id="leader-name">Журавлев Михаил Сергеевич</h3>
+            <a class="text-link person-email" id="leader-email" href="mailto:mzhuravlev@hse.ru">mzhuravlev@hse.ru</a>
+            <a class="person-page" id="leader-page" href="https://www.hse.ru/staff/mikhail_zhuravlev" target="_blank" rel="noopener">Страница на сайте ВШЭ ↗</a>
+          </div>
+        </article>
+        <article class="person-card">
+          <div class="person-avatar" id="manager-avatar" aria-label="Место для фотографии менеджера программы">ДЛ</div>
+          <div>
+            <p class="person-role">Менеджер образовательной программы</p>
+            <h3 id="manager-name">Лященко Даниил Андреевич</h3>
+            <a class="text-link person-email" id="manager-email" href="mailto:dlyashchenko@hse.ru">dlyashchenko@hse.ru</a>
+            <a class="person-page" id="manager-page" href="https://www.hse.ru/org/persons/925436656" target="_blank" rel="noopener">Страница на сайте ВШЭ ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="small-note">Пока вместо фотографий отображаются инициалы. Фотографии можно добавить в папку images и указать их имена в data/profile.json.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><span>Digital Law</span><span>Учебный информационный проект</span><a href="#top">Наверх ↑</a></div></footer>
+</body>
+</html>
