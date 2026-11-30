@@ -1,0 +1,31 @@
+{
+  "student": {
+    "name": "Курбанова Арина Данииловна",
+    "initials": "АД",
+    "group": "БЮРЦЮ252",
+    "university": "Национальный исследовательский университет «Высшая школа экономики»",
+    "email": "adkurbanova@edu.hse.ru",
+    "photo": "",
+    "workOne": "https://github.com/quistall1/web-study-arina-1013",
+    "workTwo": "https://github.com/quistall1/digital-law"
+  },
+  "program": {
+    "name": "Юриспруденция: цифровой юрист",
+    "description": "Бакалаврская программа НИУ ВШЭ сочетает юридическую подготовку с изучением современных технологий, цифровых инструментов и междисциплинарных подходов. В учебном процессе уделяется внимание цифровой составляющей права, анализу данных и созданию несложных юридических продуктов.",
+    "url": "https://www.hse.ru/ba/dlawyer/"
+  },
+  "leader": {
+    "name": "Журавлев Михаил Сергеевич",
+    "initials": "МЖ",
+    "email": "mzhuravlev@hse.ru",
+    "page": "https://www.hse.ru/staff/mikhail_zhuravlev",
+    "photo": ""
+  },
+  "manager": {
+    "name": "Лященко Даниил Андреевич",
+    "initials": "ДЛ",
+    "email": "dlyashchenko@hse.ru",
+    "page": "https://www.hse.ru/org/persons/925436656",
+    "photo": ""
+  }
+}
