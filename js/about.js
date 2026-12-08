@@ -38,6 +38,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     const student = profile.student;
     setText("student-name", student.name);
+    setText("student-course", student.course);
     setText("student-group", "Группа " + student.group);
     setText("student-university", student.university);
     setLink("student-email", "mailto:" + student.email, student.email);
