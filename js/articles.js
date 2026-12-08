@@ -1,46 +1,43 @@
 document.addEventListener("DOMContentLoaded", async function () {
-  const container = document.getElementById("articles-container");
-  const errorMessage = document.getElementById("articles-error");
-  if (!container) return;
-
   try {
     const response = await fetch("data/articles.json");
-    if (!response.ok) throw new Error("Не удалось получить JSON");
+    if (!response.ok) {
+      throw new Error("Не удалось загрузить файл со статьями");
+    }
+
     const articles = await response.json();
 
-    container.innerHTML = "";
-    articles.forEach(function (article, index) {
+    articles.forEach(function (article) {
+      const section = article.section === 1 ? "section-1-articles" : "section-2-articles";
+      const container = document.getElementById(section);
+
+      if (!container) return;
+
       const card = document.createElement("article");
       card.className = "article-card";
 
-      const meta = document.createElement("div");
-      meta.className = "article-meta";
-
-      const category = document.createElement("span");
+      const category = document.createElement("p");
+      category.className = "article-meta";
       category.textContent = article.category;
 
-      const number = document.createElement("span");
-      number.textContent = String(index + 1).padStart(2, "0");
+      const title = document.createElement("h3");
+      title.textContent = article.title;
 
-      meta.append(category, number);
-
-      const heading = document.createElement("h3");
-      heading.textContent = article.title;
-
-      const summary = document.createElement("p");
-      summary.textContent = article.summary;
+      const description = document.createElement("p");
+      description.textContent = article.summary;
 
       const link = document.createElement("a");
-      link.className = "card-link";
       link.href = article.link;
-      link.textContent = "Подробнее →";
+      link.textContent = "Подробнее";
 
-      card.append(meta, heading, summary, link);
+      card.append(category, title, description, link);
       container.append(card);
     });
   } catch (error) {
-    container.innerHTML = "";
-    if (errorMessage) errorMessage.hidden = false;
     console.error("Ошибка загрузки статей:", error);
+    const firstSection = document.getElementById("section-1-articles");
+    if (firstSection) {
+      firstSection.textContent = "Не удалось загрузить материалы. Попробуйте обновить страницу.";
+    }
   }
 });
