@@ -6,7 +6,7 @@
     "group": "БЮРЦЮ252",
     "university": "НИУ ВШЭ, факультет права",
     "email": "adkurbanova@edu.hse.ru",
-    "photo": "",
+    "photo": "images/student.jpg",
     "workOne": "https://github.com/quistall1/web-study-arina-1013",
     "workTwo": "https://github.com/quistall1/digital-law"
   },
@@ -20,13 +20,13 @@
     "initials": "МЖ",
     "email": "mzhuravlev@hse.ru",
     "page": "https://www.hse.ru/staff/mikhail_zhuravlev",
-    "photo": ""
+    "photo": "images/leader.jpg"
   },
   "manager": {
     "name": "Лященко Даниил Андреевич",
     "initials": "ДЛ",
     "email": "dlyashchenko@hse.ru",
     "page": "https://www.hse.ru/org/persons/925436656",
-    "photo": ""
+    "photo": "images/manager.jpg"
   }
 }
