@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Форма обратной связи проекта Digital Law.">
   <title>Digital Law — обратная связь</title>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/main.js" defer></script>
@@ -12,72 +11,83 @@
 <body id="top">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><span class="brand-mark">DL</span><span>Digital Law</span></a>
+      <a class="brand" href="index.html">Digital Law</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Меню</button>
       <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
-        <a href="index.html">Главная</a><a href="articles.html">Статьи</a><a href="topics.html">Разделы</a><a href="about.html">Об авторе</a><a href="feedback.html">Обратная связь</a>
+        <a href="index.html">Главная</a>
+        <a href="articles.html">Статьи</a>
+        <a href="topics.html">Разделы</a>
+        <a href="about.html">Об авторе</a>
+        <a href="feedback.html">Обратная связь</a>
       </nav>
     </div>
   </header>
 
   <main class="container page-main">
     <section class="page-intro" id="intro">
-      <p class="eyebrow">Связаться с автором</p><h1>Обратная связь</h1>
-      <p class="lead">Можно отправить вопрос по материалам сайта или предложить тему для следующей статьи.</p>
+      <h1>Обратная связь</h1>
+      <p class="lead">Через эту форму можно отправить вопрос или отзыв о сайте.</p>
     </section>
 
     <nav class="in-page-nav" aria-label="Навигация по странице">
-      <a href="#form-section">Форма сообщения</a><a href="#how-it-works">Как отправляется сообщение</a><a href="#top">К началу страницы ↑</a>
+      <a href="#message-form">Форма</a>
+      <a href="#form-info">Как отправляется сообщение</a>
+      <a href="#top">К началу страницы</a>
     </nav>
 
-    <section class="form-layout" id="form-section">
-      <div class="form-aside">
-        <p class="eyebrow">Контакт</p><h2>Есть вопрос?</h2>
-        <p>Заполните форму. Поля, отмеченные звёздочкой, обязательны для заполнения.</p>
-        <p class="small-note">Данные отправляются на внешний сервис обработки форм и пересылаются на электронную почту автора.</p>
-      </div>
+    <section class="form-section" id="message-form">
       <form class="feedback-form" id="feedback-form" action="https://formsubmit.co/adkurbanova@edu.hse.ru" method="POST">
-        <input type="hidden" name="_subject" value="Новое сообщение с сайта Digital Law">
+        <input type="hidden" name="_subject" value="Сообщение с сайта Digital Law">
         <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="true">
 
         <div class="form-field">
           <label for="visitor-name">Ваше имя *</label>
-          <input id="visitor-name" name="visitor_name" type="text" autocomplete="name" required minlength="2" placeholder="Например, Анна">
+          <input id="visitor-name" name="visitor_name" type="text" required minlength="2" placeholder="Введите имя">
         </div>
+
         <div class="form-field">
           <label for="visitor-email">Электронная почта *</label>
-          <input id="visitor-email" name="visitor_email" type="email" autocomplete="email" required placeholder="name@example.com">
+          <input id="visitor-email" name="visitor_email" type="email" required placeholder="name@example.com">
         </div>
+
         <div class="form-field">
           <label for="message-topic">Тема сообщения *</label>
-          <input id="message-topic" name="message_topic" type="text" required placeholder="Например, вопрос о персональных данных">
+          <input id="message-topic" name="message_topic" type="text" required placeholder="Например, вопрос по статье">
         </div>
+
         <div class="form-field">
-          <label for="question-count">Количество вопросов в сообщении</label>
+          <label for="question-count">Количество вопросов</label>
           <input id="question-count" name="question_count" type="number" min="1" max="10" value="1" required>
         </div>
+
         <fieldset class="form-field">
           <legend>Тип сообщения *</legend>
-          <label class="radio-option"><input type="radio" name="message_type" value="Вопрос по статье" checked> Вопрос по статье</label>
-          <label class="radio-option"><input type="radio" name="message_type" value="Предложение темы"> Предложение темы</label>
-          <label class="radio-option"><input type="radio" name="message_type" value="Отзыв о сайте"> Отзыв о сайте</label>
+          <label class="radio-option"><input type="radio" name="message_type" value="Вопрос" checked> Вопрос</label>
+          <label class="radio-option"><input type="radio" name="message_type" value="Отзыв"> Отзыв</label>
+          <label class="radio-option"><input type="radio" name="message_type" value="Предложение"> Предложение</label>
         </fieldset>
+
         <div class="form-field">
-          <label for="message-text">Сообщение *</label>
-          <textarea id="message-text" name="message_text" rows="5" required minlength="10" placeholder="Напишите ваше сообщение…"></textarea>
+          <label for="message-text">Текст сообщения *</label>
+          <textarea id="message-text" name="message_text" rows="5" required minlength="10" placeholder="Напишите сообщение"></textarea>
         </div>
-        <button class="button button-primary submit-button" type="submit">Отправить сообщение</button>
-        <p class="form-status" id="form-status" aria-live="polite">Перед отправкой проверьте введённые данные.</p>
+
+        <button class="button" type="submit">Отправить</button>
+        <p class="form-status" id="form-status" aria-live="polite">Заполните обязательные поля перед отправкой.</p>
       </form>
     </section>
 
-    <section class="section section-muted-box" id="how-it-works">
-      <p class="eyebrow">Отправка данных</p><h2>Как работает форма</h2>
-      <p>После проверки обязательных полей браузер отправляет заполненные данные на удалённый сервис методом POST. Все поля формы имеют осмысленные значения name; пустые обязательные поля не проходят встроенную проверку браузера.</p>
+    <section class="content-section" id="form-info">
+      <h2>Отправка формы</h2>
+      <p>Форма отправляет заполненные данные на внешний сервис FormSubmit методом POST. При первом использовании сервис может попросить подтвердить адрес электронной почты. Обязательные поля нельзя отправить пустыми.</p>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><span>Digital Law</span><span>Учебный информационный проект</span><a href="#top">Наверх ↑</a></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Digital Law · Учебный проект</span>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
 </body>
 </html>
